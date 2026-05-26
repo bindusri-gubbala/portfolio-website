@@ -1,0 +1,22 @@
+.sec5 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: blanchedalmond;
+    margin-top: 100px;
+    justify-content: end;
+}
+
+.sec5  > :nth-child(2){
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 14px;
+}
+@media(max-width: 767px){
+    .sec5 {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

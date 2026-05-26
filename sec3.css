@@ -1,0 +1,137 @@
+
+.sec3{
+    padding: 100px 80px;
+    background-color: #fff8f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.sec-3-1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.sec-3-1 span{
+    font-size: 18px;
+    font-weight: 600;
+    color: gray;
+}
+
+.sec-3-1 h1{
+    font-size: 50px;
+    color: darkorange;
+}
+
+.blog-container{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.blog-card{
+    width: 75%;
+    background-color: white;
+    border: 2px solid #e5e5e5;
+    border-radius: 25px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.08);
+}
+
+.blog-card:hover{
+    transform: translateY(-5px);
+}
+
+.blog-card h2{
+    color: darkorange;
+    font-size: 30px;
+}
+
+.blog-card p{
+    width: 100%;
+    line-height: 1.8;
+    color: #333;
+}
+
+.blog-card button{
+    width: fit-content;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 2px solid black;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.blog-card button:hover{
+    background-color: darkorange;
+    border-color: darkorange;
+}
+
+/* tablet */
+
+@media(max-width:1024px){
+
+    .sec3{
+        padding: 80px 40px;
+    }
+
+    .blog-card{
+        width: 90%;
+    }
+
+    .blog-card h2{
+        text-align: center;
+    }
+
+    .blog-card p{
+        text-align: center;
+    }
+
+    .blog-card button{
+        align-self: center;
+    }
+}
+
+/* mobile */
+
+@media(max-width:767px){
+
+    .sec3{
+        padding: 60px 20px;
+    }
+
+    .sec-3-1 h1{
+        font-size: 40px;
+    }
+
+    .blog-card{
+        width: 100%;
+        padding: 25px;
+    }
+
+    .blog-card h2{
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .blog-card p{
+        font-size: 16px;
+        text-align: center;
+        line-height: 1.7;
+    }
+
+    .blog-card button{
+        align-self: center;
+    }
+}

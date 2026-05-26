@@ -1,0 +1,150 @@
+.sec2{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 0px;
+    
+}
+
+.sec-2-1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 150px;
+}
+
+.sec-2-1 > :nth-child(1){
+    font-weight: 600;
+}
+
+.sec-2-2{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    padding: 100px;
+    gap: 60px;
+}
+
+.sec-2-2-1{
+    margin-left: 150px;
+}
+
+.sec-2-2-1 img{
+    width: 300px;
+    border-radius: 50%;
+}
+
+.sec-2-2-2{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.sec-2-2-2-1{
+    display: flex;
+    gap: 30px;
+    flex-direction: row;
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    width: 300px;
+    padding: 20px;
+    border-radius: 20px;
+    gap: 5px;
+}
+
+.box img{
+    width: 35px;
+}
+
+.box > :nth-child(2){
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.box > :nth-child(3),
+.box > :nth-child(4),
+.box > :nth-child(5){
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.p1{
+    width: 80%;
+}
+
+/* tablet */
+
+@media(max-width:1024px){
+
+    .sec2{
+        padding-bottom: 80px;
+    }
+
+    .sec-2-2{
+        margin-top: 6px;
+        flex-direction: column;
+        padding: 50px;
+    }
+
+    .sec-2-2-1{
+        margin-left: 0px;
+    }
+
+    .sec-2-2-2{
+        align-items: center;
+    }
+
+    .p1{
+        text-align: center;
+    }
+}
+
+/* mobile */
+
+@media(max-width:767px){
+
+    .sec2{
+        padding-bottom: 60px;
+    }
+
+    .sec-2-1{
+        margin-top: 100px;
+    }
+
+    .sec-2-2{
+        margin-top: 6px;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .sec-2-2-1{
+        margin-left: 0px;
+    }
+
+    .sec-2-2-1 img{
+        width: 250px;
+    }
+
+    .sec-2-2-2{
+        align-items: center;
+    }
+
+    .sec-2-2-2-1{
+        flex-direction: column;
+    }
+
+    .box{
+        width: 250px;
+    }
+
+    .p1{
+        width: 100%;
+        text-align: center;
+    }
+}
